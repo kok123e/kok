@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unikaj przeszkód - Gra</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Menu główne -->
+    <div id="menu">
+        <h1>Unikaj przeszkód!</h1>
+        <button id="startBtn">Start</button>
+        <button id="instructionsBtn">Instrukcje</button>
+        <button id="levelMenuBtn">Wybór poziomu</button>
+        <p id="instructionsText" style="display:none;">
+            Steruj kwadratem strzałkami góra/dół.<br>
+            Unikaj przeszkód i zbieraj punkty!
+        </p>
+    </div>
+
+    <!-- Menu wyboru poziomu -->
+    <div id="levelMenu" style="display:none;">
+        <h2>Wybierz poziom</h2>
+        <div id="levelsContainer"></div>
+        <button id="backBtn">Powrót do menu głównego</button>
+    </div>
+
+    <!-- Kontener gry -->
+    <div id="gameContainer" style="display:none;">
+        <canvas id="gameCanvas" width="800" height="600"></canvas>
+        <p>Wynik: <span id="score">0</span> | Poziom: <span id="levelDisplay">1</span></p>
+        <button id="pauseBtn">Pauza</button>
+        <button id="restartBtn">Restart</button>
+    </div>
+
+    <!-- Muzyka -->
+    <audio id="bgMusic" loop>
+        <source src="832747__silverillusionist__elysian-depths-loop-120-bpm-8-bars.wav" type="audio/wav">
+        Twoja przeglądarka nie obsługuje elementu audio.
+    </audio>
+
+    <script src="main.js"></script>
+</body>
+</html>
